@@ -68,3 +68,5 @@ Projeto independente, sem vínculo com o CNPq.
 ## Autoria
 
 Criado por **Laura Barros** · [@laurabarros5](https://github.com/laurabarros5)
+
+Distribuído sob a [licença MIT](LICENSE): você pode usar, modificar e compartilhar, mantendo o crédito.
