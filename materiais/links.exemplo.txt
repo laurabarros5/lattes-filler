@@ -1,0 +1,2 @@
+# Copie este arquivo para links.txt e cole links e DOIs, um por linha.
+# Ex.: https://doi.org/10.1234/abcd  (artigo da revista X)

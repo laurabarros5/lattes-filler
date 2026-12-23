@@ -1,0 +1,12 @@
+# Dados pessoais: nunca publicar
+materiais/*
+!materiais/links.exemplo.txt
+revisao/*
+!revisao/entradas.exemplo.csv
+
+# Configuração local e sistema
+.claude/
+.env
+Thumbs.db
+desktop.ini
+.DS_Store
