@@ -1,10 +1,29 @@
 # Lattes Filler
 
-Instruções para o [Claude Code](https://claude.com/claude-code) preencher o Currículo Lattes a partir dos seus materiais:
-certificados, publicações, links, vídeos, exposições e experiência profissional.
+Uma aplicação que funciona através do Claude, a IA da Anthropic, para atualizar o Currículo Lattes a partir dos seus
+próprios materiais: certificados, publicações, links, vídeos, exposições e experiência profissional.
 
-O Lattes não tem API de escrita. Por isso, o projeto não é um programa: é um fluxo de trabalho que o Claude segue para
-ler os materiais, classificar cada item, pedir a sua aprovação e preencher os formulários no seu Chrome.
+## O que faz
+
+- Lê PDFs, imagens, links, DOIs e listas, e extrai os dados de cada item.
+- Indica em qual categoria do Lattes cada item entra.
+- Monta uma planilha para você revisar, com os dados que faltam sinalizados.
+- Preenche os formulários do Lattes com os itens que você aprovou.
+
+## Como é feito
+
+O Lattes não tem API pública de escrita. Por isso, o projeto não é um programa tradicional: é um conjunto de instruções
+e um guia de categorias que o [Claude Code](https://claude.com/claude-code) segue. O preenchimento acontece no seu
+Chrome, pela extensão Claude in Chrome, na sessão em que você já entrou.
+
+## Principais benefícios
+
+- **Menos digitação:** você reúne os materiais, e o Claude preenche os formulários.
+- **Ajuda com as categorias:** o guia mostra onde entra cada tipo de produção, inclusive as menos óbvias, como
+  newsletters, canais de vídeo e exposições.
+- **Menos duplicatas:** antes de inserir, o Claude confere o que já está no currículo.
+- **Você no controle:** nada é inserido sem a sua aprovação, e o envio ao CNPq é sempre seu.
+- **Histórico organizado:** a planilha registra a origem e a situação de cada item.
 
 ## Como funciona
 
