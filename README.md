@@ -25,20 +25,25 @@ Chrome, pela extensão Claude in Chrome, na sessão em que você já entrou.
 - **Você no controle:** nada é inserido sem a sua aprovação, e o envio ao CNPq é sempre seu.
 - **Histórico organizado:** a planilha registra a origem e a situação de cada item.
 
-## Como funciona
+## Como começar
 
-1. Você coloca os materiais em `materiais/`.
-2. O Claude classifica tudo e monta `revisao/entradas.csv`.
-3. Você revisa e aprova os itens.
-4. Você entra no Lattes, e o Claude insere os itens aprovados, conferindo antes se já existem.
-5. Você confere o currículo e envia ao CNPq.
+Não é preciso saber programar. Em resumo:
 
-O passo a passo está em [COMO-USAR.md](COMO-USAR.md).
+1. Instale o aplicativo do Claude e a extensão Claude in Chrome.
+2. Baixe este projeto: botão verde **Code** > **Download ZIP**. Depois, extraia a pasta.
+3. Coloque seus materiais na pasta `materiais`.
+4. No Claude, abra a aba **Code**, escolha a pasta do projeto e escreva: *"Processe os materiais novos."*
+5. Revise a lista e aprove os itens.
+6. Entre no Lattes pelo Chrome e peça para o Claude inserir os itens aprovados.
+7. Confira o currículo e envie ao CNPq.
+
+**[Veja o passo a passo completo para iniciantes](COMO-USAR.md)**, com links de instalação e solução de problemas.
 
 ## Requisitos
 
-- Claude Code
-- Google Chrome com a extensão Claude in Chrome conectada
+- Windows ou macOS
+- Conta no Claude com plano pago
+- Google Chrome com a extensão Claude in Chrome
 - Uma conta no Currículo Lattes
 
 ## Arquivos
@@ -59,3 +64,7 @@ O passo a passo está em [COMO-USAR.md](COMO-USAR.md).
 - O site do Lattes pode mudar, e avisos dele às vezes travam o controle do navegador.
 
 Projeto independente, sem vínculo com o CNPq.
+
+## Autoria
+
+Criado por **Laura Barros** · [@laurabarros5](https://github.com/laurabarros5)
